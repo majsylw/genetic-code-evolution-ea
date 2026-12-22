@@ -14,5 +14,5 @@ env/
 .DS_Store
 Thumbs.db
 
-# results/*.png
-# results/*.csv
+*.png
+*.csv
